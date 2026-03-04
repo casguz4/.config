@@ -3,23 +3,56 @@
 
 # Sets user-defined palette
 # Palettes must be defined _after_ this line
-palette = "catppuccin_frappe"
+palette = "dracula"
 
 # Starship modules
 [character]
+# dracula
+error_symbol = "[λ](bold red)"
+success_symbol = "[λ](bold green)"
 # Note the use of Catppuccin color 'peach'
-success_symbol = "[[󰄛](green) ❯](peach)"
-error_symbol = "[[󰄛](red) ❯](peach)"
+# success_symbol = "[[󰄛](green) ❯](peach)"
+# error_symbol = "[[󰄛](red) ❯](peach)"
 vimcmd_symbol = "[󰄛 ❮](subtext1)" # For use with zsh-vi-mode
-
-[git_branch]
-style = "bold mauve"
 
 [directory]
 truncation_length = 4
-style = "bold lavender"
+style = "bold green"
+
+[aws]
+style = "bold orange"
+
+[cmd_duration]
+style = "bold yellow"
+
+[git_branch]
+style = "bold pink"
+
+[git_status]
+style = "bold red"
+
+[hostname]
+style = "bold purple"
+
+[username]
+format = "[$user]($style) on "
+style_user = "bold cyan"
 
 # Palette definitions
+[palettes.dracula]
+background = "#282a36"
+current_line = "#44475a"
+foreground = "#f8f8f2"
+comment = "#6272a4"
+cyan = "#8be9fd"
+green = "#50fa7b"
+orange = "#ffb86c"
+pink = "#ff79c6"
+purple = "#bd93f9"
+red = "#ff5555"
+yellow = "#f1fa8c"
+
+
 [palettes.catppuccin_latte]
 rosewater = "#dc8a78"
 flamingo = "#dd7878"
