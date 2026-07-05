@@ -5,7 +5,9 @@ add_newline = true
 
 format = """
 $python$directory$git_branch$git_status$nodejs$golang$fill$status$cmd_duration
-$character$fill$time"""
+$character"""
+
+right_format = """$time"""
 
 continuation_prompt = '▶▶ '
 
